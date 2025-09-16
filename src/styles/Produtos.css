@@ -1,0 +1,167 @@
+/* LISTA DE PRODUTOS */
+.produtos-lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 20px;
+}
+
+/* CARD INDIVIDUAL */
+.produto-card {
+  flex: 0 0 calc(25% - 20px);
+  width: 220px;
+  padding:6px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s;
+  background-color: #1c1c1c;
+}
+
+.produto-card:hover {
+  transform: scale(1.05);
+}
+
+.produto-card img {
+  margin-left: 380px;
+  width: 50%;
+  max-height: 400px; /* limita a altura sem cortar */
+  object-fit: contain; /* garante que a imagem inteira apareça */
+  height: 210px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-top: 130px;
+}
+
+.produto-card h3 {
+  font-size: 15px;
+  margin: 10px 0 5px;
+  color: #fff;
+}
+
+.produto-card p {
+  font-size: 13px;
+  color: #f5f5f5;
+}
+
+body.lightmode .produto-card {
+  background-color: #fff;
+}
+
+body.lightmode .produto-card h3 {
+  color: #000;
+}
+
+body.lightmode .produto-card p {
+  color: #050505;
+}
+
+.produto-card span {
+  font-weight: bold;
+  color: #7851A9;
+}
+
+/* BOTÃO DO CARRINHO */
+.botaodocarrinho {
+  background-color: transparent;
+  margin-left: 10px;
+}
+
+/* FILTROS DE CATEGORIA */
+.filtro-produtos {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.filtro-produtos button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 20px;
+  background-color: #7851A9;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.filtro-produtos button:hover {
+  background-color: #5e3d8c;
+}
+
+body.lightmode .filtro-produtos button {
+  background-color: #333;
+  color: #fff;
+}
+
+body.lightmode .filtro-produtos button:hover {
+  background-color: #555;
+}
+
+/* SEÇÃO DE BERMUDAS */
+.secao-bermudas {
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.secao-bermudas h2 {
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+body.lightmode .secao-bermudas h2 {
+  color: #000;
+}
+  /* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .produtos-lista {
+    gap: 12px;
+    margin: 10px;
+    justify-content: center;
+  }
+
+  .produto-card {
+    flex: 0 0 calc(50% - 12px); /* 2 cards por linha */
+    width: 100%;
+    margin: 0 auto;
+    padding: 6px;
+  }
+
+  .produto-card img {
+    width: 80%; /* imagem menor e centralizada */
+    height: auto;
+    margin: 0 auto 10px;
+    display: block;
+    margin-top: 20px; /* ajusta espaçamento superior */
+    object-fit: contain;
+  }
+
+  .produto-card h3 {
+    font-size: 14px;
+  }
+
+  .produto-card p {
+    font-size: 12px;
+  }
+
+  .filtro-produtos {
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+  }
+
+  .filtro-produtos button {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .secao-bermudas h2 {
+    font-size: 18px;
+  }
+}

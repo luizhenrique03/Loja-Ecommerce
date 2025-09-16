@@ -1,0 +1,232 @@
+/* NAVBAR PRINCIPAL */
+.navbar {
+  margin: 10px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 30px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+  position: relative;
+  color: #333;
+  max-width: 1200px;
+}
+
+/* MODO CLARO GLOBAL */
+body.lightmode {
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.lightmode .navbar {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+body.lightmode .navbar a,
+body.lightmode .navbar .lupa-btn,
+body.lightmode .navbar .cart-icon,
+body.lightmode .navbar .botao-lightmode,
+body.lightmode .navbar .close-btn {
+  color: #ffffff !important;
+}
+
+/* LINKS DE NAVEGAÇÃO */
+.links {
+  display: flex;
+  gap: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+/* SEÇÃO DIREITA */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BOTÕES */
+.lupa-btn,
+.botao-lightmode {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.cart-icon {
+  font-size: 22px;
+  color: #333;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cart-icon:hover {
+  transform: scale(1.1);
+}
+
+.botao-lightmode {
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.botao-lightmode:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* BOTÃO DE FECHAR */
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #333;
+  padding: 6px 10px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: #eaeaea;
+}
+
+/* BARRA DE BUSCA EXPANDIDA */
+.expand-search {
+  justify-content: center;
+  background: transparent;
+}
+
+/* CONTAINER DA BARRA DE BUSCA */
+.search-full {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 10px;
+  margin-right: 5px;
+}
+
+/* CARD DA BUSCA + RESULTADOS */
+.search-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+  padding: 10px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-right: 20px;
+}
+
+/* LINHA DO INPUT + BOTÃO */
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* CAMPO DE BUSCA */
+.search-input-full {
+  flex: 1;
+  padding: 9px 14px;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #f5f5f5;
+}
+
+/* RESULTADOS DA BUSCA */
+.resultados-busca {
+  width: 100%;
+}
+
+.resultados-busca ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* ITEM DE SUGESTÃO */
+.item-sugestao {
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.item-sugestao:hover {
+  background-color: #eaeaea;
+}
+
+/* MENSAGEM DE NENHUM RESULTADO */
+.sem-resultado {
+  padding: 10px 14px;
+  color: #999;
+  font-style: italic;
+}
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: row;      /* manter horizontal */
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 12px;
+    flex-wrap: nowrap;        /* não quebrar linha */
+  }
+
+  .links {
+    flex-direction: row;
+    gap: 8px;                 /* reduz espaçamento */
+    flex-shrink: 1;           /* permite encolher se necessário */
+    overflow-x: auto;         /* barra de rolagem horizontal se necessário */
+  }
+
+  .links a {
+    font-size: 0.85rem;       /* menor pra caber */
+    padding: 6px 8px;
+    white-space: nowrap;      /* evita quebra de linha */
+  }
+
+  .right-section {
+    display: flex;
+    gap: 6px;
+    flex-shrink: 0;           /* não encolhe */
+    align-items: center;
+  }
+
+  .lupa-btn,
+  .cart-icon,
+  .botao-lightmode {
+    font-size: 1rem;          /* reduz tamanho */
+    padding: 4px 6px;
+  }
+
+  .search-full {
+    margin-top: 5px;
+    margin-right: 0;
+    padding: 0 8px;
+  }
+
+  .search-wrapper {
+    max-width: 100%;
+    padding: 6px;
+  }
+
+  .search-input-full {
+    flex: 1;
+  }
+}
+
